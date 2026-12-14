@@ -7,6 +7,10 @@ updates:
     assignees: [rogierlommers]
     groups:
       go-dependencies:
+        applies-to: version-updates
+        patterns: ["*"]
+      go-security:
+        applies-to: security-updates
         patterns: ["*"]
 
   - package-ecosystem: github-actions
